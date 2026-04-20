@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Генератор паролів</title>
+</head>
+<body>
+    <h1>Генератор паролів</h1>
+    <div class="generator">
+        <div class="password">
+            <input type="text" id="password-result" readonly />
+            <button id="copy-btn">КОПІЯ</button>
+        </div>
+        <div class="range">
+            <input type="range" id="length-slider" min="4" max="24" value="12" />
+            <span id="length-val">12</span>
+        </div>
+        <div class="options">
+            <div class="option">
+                <label><input type="checkbox" id="lowercaseCb" checked /> <span>а-з</span></label>
+            </div>
+            <div class="option">
+                <label><input type="checkbox" id="uppercaseCb" /> <span>А-З</span></label>
+            </div>
+            <div class="option">
+                <label><input type="checkbox" id="digitsCb" checked /> <span>0-9</span></label>
+            </div>
+            <div class="option">
+                <label><input type="checkbox" id="specialsCb" /> <span>!@$#%^</span></label>
+            </div>
+        </div>
+        <button class="generate" id="generate-btn">ГЕНЕРУВАТИ</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
